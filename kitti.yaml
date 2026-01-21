@@ -1,0 +1,8 @@
+path: D:\BTL20251\AI\data_kitti
+train: images/train
+val: images/val
+
+names:
+  0: car
+  1: pedestrian
+  2: cyclist
